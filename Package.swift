@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LiveKit",
-            url: "https://github.com/livekit/client-sdk-swift-xcframework/releases/download/2.20.1/LiveKit.xcframework.zip",
-            checksum: "205049431c1e77de7e4aef5428f9dba758ca70c6c05f6f84f82b1965973a96fa"
+            url: "https://github.com/livekit/client-sdk-swift-xcframework/releases/download/2.21.0/LiveKit.xcframework.zip",
+            checksum: "e83815fb1fa61c03a3d3781f77ceebf4d81fcc8ae4a57580b3be58ff6a9f1c8d"
         ),
         .binaryTarget(
             name: "LiveKitWebRTC",
-            url: "https://github.com/livekit/webrtc-xcframework/releases/download/150.7871.08/LiveKitWebRTC.xcframework.zip",
-            checksum: "008dbf8187843ab708afa44b65b8041d8ce8da99e530608cd85aa6ea3551529a"
+            url: "https://github.com/livekit/webrtc-xcframework/releases/download/150.7871.10/LiveKitWebRTC.xcframework.zip",
+            checksum: "8a521ec9ce843b143310c92260077717d3ddb4df82c21f3d99da92c455b7dd60"
         ),
         .binaryTarget(
             name: "RustLiveKitFFI",
